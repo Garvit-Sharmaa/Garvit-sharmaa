@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey, I'm Garvit 👋
 
-<!--
-**Garvit-Sharmaa/Garvit-sharmaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build AI and full-stack products that actually ship — not demos, 
+not tutorials. Real apps with real numbers.
 
-Here are some ideas to get you started:
+## What I've built
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does | Stack | Proof |
+|---------|-------------|-------|-------|
+| **AD-Astra** | AI healthcare platform — Web + Desktop + Mobile, one codebase | React · Node.js · Electron · Capacitor · TypeScript | 🏆 Hackathon Winner |
+| **PromptKit** | GPT-4o vs Gemini benchmark suite — 15+ prompt strategies tested | OpenAI API · Gemini API · React · Node.js | 38% better output relevance |
+| **AI Resume Analyzer** | NLP engine matching resumes to job descriptions | Python · NLP · React | 85%+ keyword accuracy |
+| **Study Platform** | Real-time collab platform, 50+ concurrent users | WebSockets · MongoDB · React | <100ms sync latency |
+
+## Stack
+
+**Languages:** Python · JavaScript · TypeScript · SQL  
+**Frontend:** React.js · Vite · Electron · Capacitor  
+**Backend:** Node.js · Express.js · WebSockets · REST APIs  
+**AI/LLM:** OpenAI GPT-4o · Gemini API · LangChain · NLP · Prompt Engineering  
+**Databases:** MongoDB · MySQL  
+**Tools:** Git · Figma · VS Code · Vercel · Netlify  
+
+## Currently
+
+- 🎓 2nd year B.Sc. CS at SCET Surat (CGPA 7.54)
+- 🔍 Looking for a 2–6 month SDE / AI internship
+- 📬 GarvitSharmaa015@gmail.com
