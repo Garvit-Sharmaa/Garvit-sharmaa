@@ -1,4 +1,5 @@
 # Hey, I'm Garvit 👋
+(Legal name: Garvit Bhardwaj)
 
 I build AI and full-stack products that actually ship — not demos, 
 not tutorials. Real apps with real numbers.
