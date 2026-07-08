@@ -75,7 +75,7 @@ A real-time collaborative learning platform with synchronized sessions for multi
 
 ## 🔭 Right Now
 
-- 🛠️ Building **Project AURA** — my personal portfolio site
+- 🛠️ Building **Project Nexura Solution** 
 - 🤖 Shipping production-grade AI products end to end
 - 📚 Leveling up: system design, DSA, and advanced React patterns
 - 🌍 Open to internship opportunities and open-source collaboration
