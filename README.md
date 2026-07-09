@@ -11,6 +11,8 @@ Building intelligent software that solves real problems — from an AI healthcar
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Garvit-Sharmaa)
 ![Open to Internships](https://img.shields.io/badge/Open_to-Internships-2EA44F?style=for-the-badge)
 
+www.garvitbhardwaj.co.in/
+
 </div>
 
 <br>
