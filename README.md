@@ -19,7 +19,7 @@ www.garvitbhardwaj.co.in/
 
 ## 🚀 About
 
-I'm a Computer Science student building at the intersection of **AI, backend systems, and frontend engineering**. I care more about shipping things people actually use than adding another proof-of-concept to a folder — and right now I'm deepening my focus on production-grade AI systems and modern ML workflows.
+I'm a Computer Science student building at the intersection of **AI, backend systems, and frontend engineering**. I care more about shipping things people actually use than adding another proof-of-concept to a folder and right now I'm deepening my focus on production-grade AI systems and modern ML workflows.
 
 ---
 
