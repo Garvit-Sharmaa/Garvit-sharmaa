@@ -96,6 +96,6 @@ Software should be useful, scalable, maintainable, and fast. If it doesn't solve
 
 <div align="center">
 
-*Building software that people remember—not because it's complicated, but because it works.*
+*Building software that people remember not because it's complicated, but because it works.*
 
 </div>
