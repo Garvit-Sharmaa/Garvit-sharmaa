@@ -29,13 +29,23 @@ I'm a Computer Science student building at the intersection of **AI, backend sys
 An AI healthcare platform built for accessibility — intelligent symptom analysis, computer-vision skin analysis, and multilingual support — cross-platform (web, desktop, mobile) with an offline-first architecture and a full hospital appointment workflow.
 `React` `TypeScript` `Node.js` `Express` `Electron` `Capacitor` `MongoDB`
 
-**🤖 PromptKit**
-A benchmark suite for evaluating prompt-engineering strategies across multiple LLMs — multi-model comparison, automated benchmarking, and performance analytics.
-`React` `Node.js` `OpenAI API` `Gemini API`
+**⌨️ [Keystra — Typing Intelligence Platform](https://github.com/Garvit-Sharmaa/Keystra)** &nbsp;[![Live Demo](https://img.shields.io/badge/Live-Demo-2EA44F?style=flat-square)](https://keystra-web.vercel.app)
 
-**📄 AI Resume Analyzer**
-An NLP system that scores resumes against job descriptions and surfaces concrete, actionable improvements.
-`Python` `NLP` `React`
+A high-performance, full-stack typing intelligence platform built to improve typing speed and accuracy through personalized training. Features a zero-render typing engine, real-time keystroke analytics, a progressive 45-chapter learning curriculum, adaptive weak-key training, performance heatmaps, gamified achievements, and an event-driven serverless backend.
+
+`Next.js` `TypeScript` `Node.js` `Express` `PostgreSQL` `Zustand` `Upstash QStash` `Turborepo`
+
+**🏢 [Nexura Solutions — Enterprise B2B SaaS Platform](https://github.com/Garvit-Sharmaa/Nexura-Saas-Solution)**
+
+A multi-tenant enterprise SaaS platform featuring real-time dashboards, a customizable widget engine, collaborative comments, and automated Google Sheets synchronization. Designed with tenant-level data isolation, role-based access control, immutable audit logs, background job processing, and subscription-based billing with usage quotas.
+
+`React` `Vite` `TypeScript` `NestJS` `Prisma` `PostgreSQL` `Redis` `BullMQ` `Socket.IO` `Stripe`
+
+**🧠 [Enterprise Machine Learning & AI Portfolio](https://github.com/Garvit-Sharmaa/ML-Projects)**
+
+A comprehensive ML engineering ecosystem featuring an enterprise-grade local RAG system, a centralized ML orchestration dashboard, and 19 containerized AI/ML microservices. Includes applications across NLP, LLMs, computer vision, speech processing, predictive analytics, recommendation systems, and big data. The flagship RAG system combines local LLM inference, vector search, semantic retrieval, cross-encoder reranking, evidence-based responses, and automated evaluation.
+
+`Python` `PyTorch` `HuggingFace` `FastAPI` `Docker` `Qdrant` `LlamaIndex` `Ollama` `Kafka` `PySpark` `Airflow` `Next.js`
 
 **📚 Collaborative Study Platform**
 A real-time collaborative learning platform with synchronized sessions for multiple concurrent users.
